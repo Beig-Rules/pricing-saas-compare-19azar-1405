@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مقایسه قیمت ابزارهای SaaS | فلومارکت</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #F4F4F2;
+      --surface: #FFFFFF;
+      --inverse: #0A0A0A;
+      --text: #0A0A0A;
+      --muted: #6B6B6B;
+      --stroke: #E2E2E0;
+      --accent: #0A0A0A;
+    }
+    [data-theme="dark"] {
+      --bg: #0A0A0A;
+      --surface: #141414;
+      --inverse: #F4F4F2;
+      --text: #F4F4F2;
+      --muted: #A0A0A0;
+      --stroke: #2A2A2A;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Vazirmatn", system-ui, sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; transition: background .2s, color .2s; }
+    .container { max-width: 1100px; margin: 0 auto; padding: 1.5rem; }
+    header { display: flex; justify-content: space-between; align-items: center; padding: 1rem 0; border-bottom: 1px solid var(--stroke); margin-bottom: 2rem; }
+    .logo { font-weight: 700; font-size: 1.4rem; letter-spacing: -0.02em; }
+    .theme-btn { background: none; border: 1px solid var(--stroke); color: var(--text); padding: 0.4rem 0.8rem; border-radius: 6px; cursor: pointer; font-family: inherit; }
+    h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 700; letter-spacing: -0.03em; margin-bottom: 0.5rem; }
+    .lead { font-size: 1.15rem; color: var(--muted); margin-bottom: 2.5rem; max-width: 640px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.25rem; margin: 2rem 0; }
+    .card { background: var(--surface); border: 1px solid var(--stroke); border-radius: 12px; padding: 1.5rem; position: relative; }
+    .card.featured { border-color: var(--inverse); box-shadow: 0 0 0 1px var(--inverse); }
+    .price { font-family: "JetBrains Mono", monospace; font-size: 2.4rem; font-weight: 500; margin: 0.5rem 0; }
+    .price span { font-size: 1rem; color: var(--muted); }
+    .features { list-style: none; margin: 1rem 0; }
+    .features li { padding: 0.4rem 0; border-bottom: 1px solid var(--stroke); font-size: 0.95rem; }
+    .btn { display: inline-block; background: var(--inverse); color: var(--bg); padding: 0.75rem 1.4rem; border-radius: 8px; text-decoration: none; font-weight: 600; margin-top: 1rem; transition: opacity .15s; }
+    .btn:hover { opacity: 0.85; }
+    .btn-outline { background: transparent; color: var(--text); border: 1px solid var(--stroke); }
+    footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--stroke); color: var(--muted); font-size: 0.9rem; text-align: center; }
+    .num { font-family: "JetBrains Mono", monospace; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">فلومارکت</div>
+      <button class="theme-btn" id="theme">تم تاریک</button>
+    </header>
+    <h1>مقایسه شفاف ابزارهای SaaS</h1>
+    <p class="lead">بهترین پلن را برای تیم‌های ایرانی انتخاب کنید. قیمت‌ها به تومان، فاکتور رسمی و پشتیبانی فارسی.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>استارتر</h3>
+        <div class="price"><span class="num">490,000</span> <span>تومان/ماه</span></div>
+        <ul class="features">
+          <li>تا ۵ کاربر</li>
+          <li>۱۰ پروژه</li>
+          <li>پشتیبانی ایمیل</li>
+          <li>گزارش پایه</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">شروع رایگان</a>
+      </div>
+      <div class="card featured">
+        <h3>حرفه‌ای</h3>
+        <div class="price"><span class="num">1,290,000</span> <span>تومان/ماه</span></div>
+        <ul class="features">
+          <li>تا ۲۵ کاربر</li>
+          <li>پروژه نامحدود</li>
+          <li>پشتیبانی اولویت‌دار</li>
+          <li>اتوماسیون + API</li>
+          <li>فاکتور رسمی</li>
+        </ul>
+        <a href="#contact" class="btn">انتخاب حرفه‌ای</a>
+      </div>
+      <div class="card">
+        <h3>سازمانی</h3>
+        <div class="price"><span class="num">سفارشی</span></div>
+        <ul class="features">
+          <li>کاربر نامحدود</li>
+          <li>SSO و امنیت پیشرفته</li>
+          <li>مدیر حساب اختصاصی</li>
+          <li>SLA ۹۹.۹٪</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">تماس با فروش</a>
+      </div>
+    </div>
+    <section id="contact" style="margin-top:3rem; text-align:center;">
+      <h2 style="margin-bottom:1rem;">سوال دارید؟</h2>
+      <form style="max-width:400px; margin:0 auto; display:flex; flex-direction:column; gap:0.75rem;">
+        <input type="email" placeholder="ایمیل کاری" required style="padding:0.75rem; border:1px solid var(--stroke); border-radius:8px; background:var(--surface); color:var(--text); font-family:inherit;">
+        <button type="submit" class="btn">درخواست مشاوره</button>
+      </form>
+    </section>
+    <footer>
+      <p>© 2026 فلومارکت — آماده استقرار با GitHub Pages</p>
+    </footer>
+  </div>
+  <script>
+    const btn = document.getElementById('theme');
+    const root = document.documentElement;
+    const saved = localStorage.getItem('theme') || 'light';
+    root.setAttribute('data-theme', saved);
+    btn.textContent = saved === 'dark' ? 'تم روشن' : 'تم تاریک';
+    btn.onclick = () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      btn.textContent = next === 'dark' ? 'تم روشن' : 'تم تاریک';
+    };
+    document.querySelector('form').onsubmit = e => { e.preventDefault(); alert('درخواست شما ثبت شد. به زودی تماس می‌گیریم.'); };
+  </script>
+</body>
+</html>
